@@ -715,5 +715,7 @@ if st.button("Show Tables"):
     finally:
         conn.close()
 
+
 st.caption("Created by :red[Aarti Sharma] ✨")
+
 
